@@ -1,0 +1,9 @@
+
+{
+  "name": "SportFrenzy",
+  "description": "A high-performance sports blog platform featuring real-time scores, breaking news, and AI-powered insights inspired by theScore.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
